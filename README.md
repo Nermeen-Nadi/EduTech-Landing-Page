@@ -49,7 +49,7 @@ Future Improvements
 
 
 Live Demo
-
+https://nermeen-nadi.github.io/EduTech-Landing-Page/
 
 Repository
 https://github.com/Nermeen-Nadi/EduTech-Landing-Page.git
