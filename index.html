@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EduTech Landing Page</title>
+
+    <meta name="description"
+        content="Modern educational landing page built using HTML5, CSS3 and JavaScript.">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <header id="home">
+
+        <nav class="navbar">
+
+            <div class="container">
+
+                <div class="logo">
+
+                    <a href="#">Edu<span>Tech</span></a>
+
+                </div>
+
+                <ul class="nav-links">
+
+                    <li><a href="#home">Home</a></li>
+
+                    <li><a href="#about">About</a></li>
+
+                    <li><a href="#features">Features</a></li>
+
+                    <li><a href="#gallery">Gallery</a></li>
+
+                    <li><a href="#contact">Contact</a></li>
+
+                </ul>
+
+                <div class="menu-btn">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+
+
+        <section class="hero">
+
+            <div class="container">
+
+                <h1>
+
+                    Learn Web Development
+
+                    <span>From Scratch</span>
+
+                </h1>
+
+                <p>
+
+                    Learn HTML, CSS, Bootstrap and JavaScript through practical
+                    projects and hands-on coding experience.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#about" class="btn primary-btn">
+
+                        Learn More
+
+                    </a>
+
+                    <a href="#contact" class="btn secondary-btn">
+
+                        Contact Us
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </header>
+
+
+    <section class="about" id="about">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Simple & Modern Design</h2>
+
+                <p>
+
+                    We create clean, responsive, and user-friendly websites
+                    using the latest web technologies.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="features" id="features">
+
+        <div class="container">
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+
+                    <h3>Responsive Design</h3>
+
+                    <p>
+
+                        Optimized for desktop, tablet and mobile devices.
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <i class="fa-solid fa-code"></i>
+
+                    <h3>Clean Code</h3>
+
+                    <p>
+
+                        Well-organized HTML, CSS and JavaScript structure.
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <i class="fa-solid fa-laptop-code"></i>
+
+                    <h3>Modern UI</h3>
+
+                    <p>
+
+                        Modern layouts with smooth animations and clean design.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="gallery" id="gallery">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Our Gallery</h2>
+
+                <p>
+
+                    Explore some of our latest educational activities.
+
+                </p>
+
+            </div>
+
+            <div class="gallery-grid">
+
+                <div class="gallery-item">
+
+                    <img src="Images/act1.jpg" alt="Gallery Image">
+
+                    <div class="overlay">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                    </div>
+
+                </div>
+
+                <div class="gallery-item">
+
+                    <img src="Images/act2.jpg" alt="Gallery Image">
+
+                    <div class="overlay">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                    </div>
+
+                </div>
+
+                <div class="gallery-item">
+
+                    <img src="Images/act3.jpg" alt="Gallery Image">
+
+                    <div class="overlay">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                    </div>
+
+                </div>
+
+                <div class="gallery-item">
+
+                    <img src="Images/act4.jpg" alt="Gallery Image">
+
+                    <div class="overlay">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                    </div>
+
+                </div>
+
+                <div class="gallery-item">
+
+                    <img src="Images/act5.jpg" alt="Gallery Image">
+
+                    <div class="overlay">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                    </div>
+
+                </div>
+
+                <div class="gallery-item">
+
+                    <img src="Images/act6.jpg" alt="Gallery Image">
+
+                    <div class="overlay">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="contact" id="contact">
+
+        <div class="overlay-bg">
+
+            <div class="container">
+
+                <div class="section-title white">
+
+                    <h2>Stay With Us</h2>
+
+                    <p>
+
+                        We'd love to hear from you.
+
+                    </p>
+
+                </div>
+
+                <form id="contactForm">
+
+                    <input type="text"
+                        id="name"
+                        placeholder="Full Name">
+
+                    <small class="error" id="nameError"></small>
+
+                    <input type="email"
+                        id="email"
+                        placeholder="Email Address">
+
+                    <small class="error" id="emailError"></small>
+
+                    <textarea
+                        id="message"
+                        rows="7"
+                        placeholder="Your Message"></textarea>
+
+                    <small class="error" id="messageError"></small>
+
+                    <div class="form-footer">
+
+                        <label>
+
+                            <input type="checkbox" id="subscribe">
+
+                            Subscribe to Newsletter
+
+                        </label>
+
+                        <button type="submit">
+
+                            Send Message
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <div class="container footer-content">
+
+            <p>
+
+                © 2026 WE School. All Rights Reserved.
+
+            </p>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fab fa-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <button id="scrollTop">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
