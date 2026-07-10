@@ -52,7 +52,7 @@ Live Demo
 
 
 Repository
-
+https://github.com/Nermeen-Nadi/EduTech-Landing-Page.git
 
 Author
 Nermeen Nadi Ahmed
